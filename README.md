@@ -2,13 +2,10 @@
 
 # Yusuf Akçakaya
 
-**I build data infrastructure for problems nobody's paying me to solve.**  
-A 50-year Boğaziçi course-scheduling archive with 140,000+ slots. A national university-admissions
-platform covering 21,000+ programs and 128,000+ historical records. A KOReader plugin registry with
-1,100+ entries. Scrapers, distributed systems, and the occasional LLM agent — most of it lives at
-[fusuycorp](https://github.com/fusuycorp), the rest is here.
+**Systems builder, Boğaziçi MIS researcher, and pragmatic toolmaker.**  
+I build deterministic agent tooling, AST code-intelligence engines, and academic/public data platforms — production web apps live at [fusuycorp](https://github.com/fusuycorp), core developer tools & research live here.
 
-[Blog](https://daginikmasa.com) &nbsp;•&nbsp; [fusuycorp](https://github.com/fusuycorp) &nbsp;•&nbsp; [Email](mailto:yusufakcakaya@gmail.com)
+[Website](https://yusufakcakaya.com) &nbsp;•&nbsp; [Agent Arena](https://fusuycorp.com) &nbsp;•&nbsp; [fusuycorp](https://github.com/fusuycorp) &nbsp;•&nbsp; [Email](mailto:yusufakcakaya@gmail.com)
 
 ---
 
@@ -20,71 +17,68 @@ platform covering 21,000+ programs and 128,000+ historical records. A KOReader p
 
 </div>
 
-### 🛠️ Featured Projects
+### Featured Systems & Open Source
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎓 <a href="https://github.com/fusuycorp/boun-archive">BOUN Archive</a></h4>
-      <p>Historical course-scheduling analytics platform covering 50+ years and 140,000+ slots. Distributed microservices — SvelteKit, FastAPI, Redis, Meilisearch, Postgres — deployed across named production nodes with CI.</p>
+      <h4>🧠 <a href="https://github.com/fusuyfusuy/mimori">Mimori</a></h4>
+      <p>Zero-daemon Rust AST code-intelligence engine: Tree-sitter symbol slicing, Personalized PageRank centrality maps, upstream blast-radius analysis, and scope-anchored project memory for AI coding agents.</p>
+      <sub><code>Rust</code> • <code>Tree-sitter</code> • <code>MCP</code> • <code>PageRank</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎓 <a href="https://github.com/fusuycorp/boun-archive">BOUN Archive</a> (<a href="https://bountools.com">bountools.com</a>)</h4>
+      <p>50+ years and 140,000+ course-scheduling slots at Boğaziçi University: CSP timetable optimizer, live quota tracking, and historical academic analytics backed by SvelteKit, FastAPI, Postgres, and Meilisearch.</p>
       <sub><code>SvelteKit</code> • <code>FastAPI</code> • <code>Postgres</code> • <code>Meilisearch</code></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h4>📊 <a href="https://github.com/fusuycorp/yokatlas-scrape">UniAtlas</a></h4>
-      <p>Scrapes 21,000+ Turkish university programs and merges 128,000+ historical admissions records into a FastAPI + React analytics dashboard, deployed on Docker Swarm behind Traefik.</p>
-      <sub><code>FastAPI</code> • <code>React</code> • <code>Docker Swarm</code> • <code>Data Pipeline</code></sub>
+      <h4>📊 <a href="https://github.com/fusuycorp/yokatlas-scrape">UniAtlas (YÖK Atlas)</a></h4>
+      <p>Automated ingestion and analytics across 21,000+ Turkish university programs and 128,000+ historical admissions records, served through a FastAPI + React dashboard on Docker Swarm.</p>
+      <sub><code>Python</code> • <code>FastAPI</code> • <code>React</code> • <code>Data Pipeline</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚙️ <a href="https://github.com/fusuyfusuy/dot-agents">dot-agents</a> &amp; <a href="https://github.com/fusuyfusuy/llm-benchyyyy">llm-benchyyyy</a></h4>
+      <p>Cross-agent operating doctrine, reusable skills, and deterministic multi-harness LLM evaluation suites across Claude Code, Codex CLI, Antigravity, Pi, and OpenCode.</p>
+      <sub><code>Python</code> • <code>Shell</code> • <code>Agent Systems</code> • <code>Benchmarks</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔍 <a href="https://github.com/fusuycorp/boun-scrape">BOUN Scrape</a></h4>
-      <p>Async scraper for Boğaziçi's legacy ASP.NET ViewState registration portals, with SHA-256 change detection and HMAC-signed webhooks. Feeds live schedule data into BOUN Archive.</p>
-      <sub><code>Python</code> • <code>Async</code> • <code>Webhooks</code> • <code>FastAPI</code></sub>
+      <h4>🔍 <a href="https://github.com/fusuycorp/boun-scrape">BOUN Scrape</a> &amp; <a href="https://github.com/fusuycorp/kvkk-scraper">KVKK Scraper</a></h4>
+      <p>Resilient async scrapers with ASP.NET ViewState handling, SHA-256 change detection, HMAC-signed webhooks, and real-time breach-disclosure alerts.</p>
+      <sub><code>Python</code> • <code>TypeScript</code> • <code>Async</code> • <code>Webhooks</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://github.com/fusuycorp/kvkk-scraper">KVKK Scraper</a></h4>
-      <p>Monitors Turkey's data protection authority for new breach disclosures, with live SSE updates and email alerts on top of a NestJS + Prisma backend.</p>
-      <sub><code>NestJS</code> • <code>Prisma</code> • <code>SSE</code> • <code>Compliance</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🎬 <a href="https://github.com/fusuycorp/titirek">Titirek</a></h4>
-      <p>Group media recommendation and voting tracker spanning books, movies, music, and podcasts. Integrates Google Books, TMDB, Spotify, and iTunes, with concurrency-safe voting.</p>
-      <sub><code>TypeScript</code> • <code>Multi-API</code> • <code>Concurrency</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📖 <a href="https://github.com/fusuyfusuy/storify.koplugin">KOReader Ecosystem</a></h4>
-      <p><a href="https://github.com/fusuyfusuy/storify.koplugin">Storify</a> is an in-app package manager for e-ink devices with SQLite WAL caching and Zip-Slip-safe deploys; <a href="https://github.com/fusuyfusuy/awesome.koreader">Awesome KOReader</a> is its 1,100+-entry plugin registry.</p>
-      <sub><code>Lua</code> • <code>SQLite</code> • <code>E-Ink UX</code></sub>
+      <h4>🎬 <a href="https://github.com/fusuycorp/hepyeni">HepYeni</a> (<a href="https://hepyeni.net">hepyeni.net</a>)</h4>
+      <p>Collaborative media recommendation and concurrency-safe voting platform spanning books, films, music, and podcasts across Google Books, TMDB, Spotify, and iTunes.</p>
+      <sub><code>TypeScript</code> • <code>Next.js</code> • <code>PocketBase</code> • <code>Docker</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/fusuyfusuy/agents-config">Agents Config & Tooling</a></h4>
-      <p>Multi-agent workspace harness: zero-daemon AST project memory (<code>agent-ctx</code>), Claude Code & Gemini CLI extensions, and live tmux subscription / token spend telemetry.</p>
-      <sub><code>Python</code> • <code>Shell</code> • <code>AI Workflows</code></sub>
+      <h4>🚀 <a href="https://github.com/fusuyfusuy/pikpik">PikPik</a> &amp; <a href="https://github.com/fusuyfusuy/trackploy">Trackploy</a></h4>
+      <p>Minimalist self-hosted PaaS control plane in Go for Docker Swarm alongside zero-latency CI/CD and deployment telemetry monitors.</p>
+      <sub><code>Go</code> • <code>Python</code> • <code>Docker Swarm</code> • <code>DevOps</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h4>🕊️ <a href="https://github.com/fusuycorp/x-reporter">X Reporter</a></h4>
-      <p>Turns your X likes and bookmarks into personalized digests, using LangGraph to orchestrate LLM summarization of referenced articles on a NestJS + BullMQ + Redis pipeline.</p>
-      <sub><code>LangGraph</code> • <code>NestJS</code> • <code>BullMQ</code> • <code>LLM</code></sub>
+      <h4>🌐 <a href="https://github.com/fusuyfusuy/yusufakcakaya.com">yusufakcakaya.com</a></h4>
+      <p>Bilingual (TR/EN) 3-ecosystem personal monograph and research showcase built with Astro 5, scroll-warp engine, and machine-readable endpoints.</p>
+      <sub><code>Astro</code> • <code>TypeScript</code> • <code>TR/EN</code></sub>
     </td>
   </tr>
 </table>
 
 ---
 
-### 🔍 Focus & Specialties
+### Focus Areas
 
-- **Distributed Data Systems**: FastAPI/SvelteKit microservices, Postgres + Redis + Meilisearch stacks, multi-node production deploys behind Traefik.
-- **Scraping & Pipelines**: Legacy ASP.NET ViewState portals, SHA-256 change detection, HMAC-signed webhooks, crawlers that outlive the sites they scrape.
-- **LLM & Agentic Systems**: LangGraph orchestration, multi-agent dev tooling, git-native context/memory management.
-- **E-Ink & Reader Runtimes**: Deep Lua internals, low-refresh display architectures, and embedded filesystem sandboxing for KOReader.
+- **Agentic Infrastructure & Code Intelligence**: Zero-daemon AST slicing, MCP gateways, multi-harness evals, and deterministic operating contracts.
+- **Distributed Data & Scraping Pipelines**: High-reliability crawlers, ViewState/portal ingestion, Postgres + Meilisearch stacks behind Traefik on ARM64 Linux.
+- **Self-Hosted Operations**: Docker Swarm, multi-arch Buildx CI/CD, Tailscale mesh tooling, and zero-bloat local-first software.
 
 ---
-
-### 📊 Stats
 
 <div align="center">
   <img height="165" src="https://github-readme-stats-rickstaa.vercel.app/api?username=fusuyfusuy&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
@@ -93,8 +87,6 @@ platform covering 21,000+ programs and 128,000+ historical records. A KOReader p
   <img src="https://streak-stats.demolab.com?user=fusuyfusuy&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </div>
 
----
-
 <div align="center">
-  <sub>Built with pragmatism & minimal code diffs. Find me around Istanbul or reading on a Kindle.</sub>
+  <sub>Istanbul, TR • Pragmatic engineering, minimal diffs, explicit state.</sub>
 </div>
