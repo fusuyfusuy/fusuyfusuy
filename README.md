@@ -58,9 +58,9 @@ I build deterministic agent tooling, AST code-intelligence engines, and academic
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🚀 <a href="https://github.com/fusuyfusuy/pikpik">PikPik</a> &amp; <a href="https://github.com/fusuyfusuy/trackploy">Trackploy</a></h4>
-      <p>Minimalist self-hosted PaaS control plane in Go for Docker Swarm alongside zero-latency CI/CD and deployment telemetry monitors.</p>
-      <sub><code>Go</code> • <code>Python</code> • <code>Docker Swarm</code> • <code>DevOps</code></sub>
+      <h4>🚀 <a href="https://github.com/fusuyfusuy/pikpik">PikPik</a> &amp; <a href="https://github.com/fusuyfusuy/akatsuki">Akatsuki</a></h4>
+      <p>Minimalist self-hosted PaaS control plane in Go for Docker Swarm alongside a compiled Rust CLI &amp; MCP knowledge gateway with hybrid FTS5 + Candle vector search.</p>
+      <sub><code>Go</code> • <code>Rust</code> • <code>Docker Swarm</code> • <code>MCP</code></sub>
     </td>
     <td width="50%" valign="top">
       <h4>🌐 <a href="https://github.com/fusuyfusuy/yusufakcakaya.com">yusufakcakaya.com</a></h4>
